@@ -85,8 +85,8 @@ def qqe(close, length=None, smooth=None, factor=None, mamode=None, drift=None, o
     if offset != 0:
         rsi_ma = rsi_ma.shift(offset)
         qqe = qqe.shift(offset)
-        long = long.shift(offset)
-        short = short.shift(offset)
+        qqe_long = qqe_long.shift(offset)
+        qqe_short = qqe_short.shift(offset)
 
     # Handle fills
     if "fillna" in kwargs:
